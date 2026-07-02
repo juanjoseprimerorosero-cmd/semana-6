@@ -1,0 +1,6 @@
+Al hacer la prueba e ingresar el JSON al progrma lo que nos duvuelve es:
+{
+  "estado": "Datos recibidos",
+  "nombre": "Maria",
+  "mensaje": "Hola comunidad"
+}

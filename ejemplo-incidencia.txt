@@ -1,0 +1,14 @@
+Un reporte que podria enviar un ciudadano en forma de un JSON podria ser el de un fallo en el alumbrado publico de esta manera:
+
+JSON:
+{
+  "tipo": "Alumbrado público",
+  "descripcion": "La farola de la esquina entre la Calle 5 y la Avenida Central lleva tres días parpadeando y se apaga por completo a medianoche."
+}
+
+RESPUESTA DEL SERVIDOR:
+{
+  "mensaje": "Incidencia registrada",
+  "tipo": "Alumbrado público",
+  "descripcion": "La farola de la esquina entre la Calle 5 y la Avenida Central lleva tres días parpadeando y se apaga por completo a medianoche."
+}
